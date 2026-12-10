@@ -345,6 +345,23 @@ CONTENT.characters = {
       ]
     },
     {
+      "name": "Boo Minsc",
+      "enabled": true,
+      "title": "Grad Student Solving Housing Crisis",
+      "location": "Petsburg, Hoarsehare Manor",
+      "iconBg": "#1b1f24",
+      "icon": "🐹",
+      "icons": [
+        "charimages/icons/Boo.png"
+      ],
+      "images": [
+      ],
+      "paragraphs": [
+        "A hamsterfolk graduate student at Petsburg Academy of Thamaturlogical Science (PATS) who's thesis pertains to solving housing inequality by making the process of building affordable. To this end, he has developed a series of magical cubes that can be configured into a variety of shapes and sizes to suit a variety of needs.",
+        "In lieu of payment, the university provided the Rescue Rangers with an old, dilapidated building named Horsehair Manor, which Boo has gleefully renovated and customized to the party's liking, in exchange for allowing him to live in and observe the goings-on of house."
+      ]
+    },
+    {
       "name": "Santa Claws",
       "enabled": false,
       "title": "Spirit of Needfest",
