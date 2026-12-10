@@ -14,12 +14,14 @@ CONTENT.characters = {
         "Between them they balance Goldcollar's twin appetites for generosity and commerce. Court gossip holds that Daisy and Wrinkles have something of a good-cop-bad-cop routine when dealing with proposals: Daisy butters guests up, and Wrinkles knocks them down with shrewdness. Daisy is said by some to be just as good a manipulator as Wrinkles, and many believe she merely hides behind a genial persona."
       ],
       "icons": [
-        "charimages/icons/King Wrinkles.png",
-        "charimages/icons/Queen Daisy.png"
+        "charimages/icons/Queen Daisy.png",
+        "charimages/icons/King Wrinkles.png"
+        
       ],
       "images": [
-        "charimages/images/King Wrinkles.jpg",
-        "charimages/images/Queen Daisy.avif"
+        "charimages/images/Queen Daisy.avif",
+        "charimages/images/King Wrinkles.jpg"
+        
       ]
     },
     {
@@ -340,6 +342,58 @@ CONTENT.characters = {
         "Yasha, once a nameless bear dockworker NPC, was promoted to 'lovable, sqeezable heartthrob' when Sal Ryefeld, on his first day in the city, saved Yasha from the brink of death after he was stabbed by an attacking sahuagin at the docks. What do you mean 'I want the character descriptions to be written from an in-universe perspective'? Ugh, everyone's a critic...",
         "Yasha lives in Petsburg with his mother, Sasha, who has a strong moonhowl accent that her son did not inherit. She delights in Yasha bringing visitors, who she happily feeds to the point of bloating while she regales them with stories from 'the old country'. Yasha, on the other hand, has adapted to city life well, plying his ample bear strength to work at the docks, but seems to dream of doing something more exciting with his life.",
         "Yasha's interests include lifting heavy objects, playing the violin poorly, baking, partying, watercolor painting, and decoupage. He recently put his decoupage skills to work to make Sal an adorable wooden bear charm for his sword, papered over with newspaper clippings depicting Sal's heroics."
+      ]
+    },
+    {
+      "name": "Santa Claws",
+      "enabled": false,
+      "title": "Spirit of Needfest",
+      "location": "The Hearts of Children Everywhere",
+      "iconBg": "#1b1f24",
+      "icon": "🐻‍❄️",
+      "icons": [
+        "charimages/icons/Santa Claws.png"
+      ],
+      "images": [
+        "charimages/images/Santa Claws.avif"
+      ],
+      "paragraphs": [
+        "Santa Claws is beloved, not just by the children of Everden, but by all. When people are at their lowest points, when they have nothing to their name, and no food to fill their bellies, they describe a benevolent spirit appearing to them and leaving a gift, one that always provides them with what they need. This is not limited to Needfest, it is said Santa's benevolence known no time period. Recipients can't agree, however, on what kind of animal he is. He's 100% a polar bear tho."
+      ]
+    },
+    {
+      "name": "Mother Winn",
+      "enabled": true,
+      "title": "Leader of the Church of the Great Sow",
+      "location": "Petsburg",
+      "iconBg": "#1b1f24",
+      "icon": "🐷",
+      "icons": [
+        "charimages/icons/Mother Winn.png"
+      ],
+      "images": [
+        "charimages/images/Mother Winn.jpg"
+      ],
+      "paragraphs": [
+        "An elderly pigfolk woman, Mother Winn has led the Great Sow's church in Petsburg for almost thirty five years. She rose from humble beginings as a farm girl, but now oversees the largest temple to the Sow in Everden. She is gracious to visitors, generous with advice, and known for remembering every parishioner's name. Many small town farmers have requested her blessings at their harvest festivals and been politely denied as her hand is needed elsewhere.",
+
+        "Those who work under her describe her as having a kind voice, but stern words. Her diciples say she holds the faith above kinship and comfort, but also that she hides an extremely shrewd tongue and an aptitude for politics of the church."
+      ]
+    },
+    {
+      "name": "Jensen Kong",
+      "enabled": false,
+      "title": "Magic Item Magnate of Petsburg",
+      "location": "Petsburg",
+      "iconBg": "#1b1f24",
+      "icon": "🦍",
+      "icons": [
+        "charimages/icons/Jensen Kong.png"
+      ],
+      "images": [
+      ],
+      "paragraphs": [
+        ""
       ]
     }
   ]
